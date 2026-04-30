@@ -40,7 +40,7 @@ This project consists of two components:
 
 ---
 
-### 🔹 Quick Clipboard
+### 🔹 Quick Clipboard — apm2/clip
 
 > *Lightweight · Fast · Keyboard-Friendly*
 
@@ -58,7 +58,7 @@ A lightweight, fast-access clipboard tool designed for quick usage.
 
 ---
 
-### 🔹 Clipboard Manager
+### 🔹 Clipboard Manager — apm21
 
 > *Full-Featured · Persistent · Powerful*
 
@@ -92,11 +92,11 @@ This separation helps avoid performance overhead and keeps each tool efficient f
 ## 🏗️ Project Structure
 
 ```
-clipboard-tools/
+Clipboard-Management-System/
 │
-├── quick-clipboard/        # ⚡ Lightweight popup clipboard tool
+├── apm2/clip     (quick clipboard)        # ⚡ Lightweight popup clipboard tool
 │
-├── clipboard-manager/      # 🗄️ Full-featured clipboard manager
+├── apm21    (clipboard-manager)      # 🗄️ Full-featured clipboard manager
 │
 ├── screenshots/            # 📸 UI screenshots
 │
@@ -205,7 +205,6 @@ clipboard-tools/
 ## 🔮 Future Improvements
 
 - [ ] 🔗 Integration between both tools
-- [ ] ☁️ Cloud synchronisation
 - [ ] ⚡ Performance optimisations for large data
 - [ ] 🌍 Cross-platform support
 
@@ -218,12 +217,6 @@ clipboard-tools/
 - 🎨 UI/UX design for productivity tools
 - 🗄️ Database vs lightweight storage comparison
 - ⚙️ Performance optimisation techniques
-
----
-
-## 📄 License
-
-> This project is for **educational purposes**.
 
 ---
 
