@@ -76,6 +76,17 @@ A full-featured clipboard management application.
 
 ---
 
+## 🐧 Platform Support
+
+This project is designed and tested for **Linux environments**.
+
+* Fully compatible with **X11**
+* Works on **Wayland** (with some limitations depending on compositor)
+
+> ⚠️ Windows and macOS are not officially supported at this time.
+
+---
+
 ## ⚙️ Key Idea
 
 > Both modules are developed **independently** for modularity and performance optimisation.
