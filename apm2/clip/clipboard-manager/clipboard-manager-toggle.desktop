@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Clipboard Manager (Toggle)
+Comment=Toggle Clipboard Manager window
+Exec=%s/.venv/bin/clipboard-manager --toggle
+Icon=edit-paste
+Type=Application
+Categories=Utility;
+StartupNotify=false
+Terminal=false
