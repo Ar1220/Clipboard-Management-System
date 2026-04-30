@@ -187,7 +187,7 @@ clipboard-tools/
 
 <div align="center">
 
-*Add your UI screenshots here*
+![Clipboard Manager Screenshot](https://github.com/user-attachments/assets/480079dc-36b4-4fca-94d4-88895d7cd38b)
 
 </div>
 
